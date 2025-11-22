@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario - Comida Rápida</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Inventario - Comida Rápida</h1>
+            <p>Control de costos y precios de nuestros productos</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section class="intro">
+            <h2>Realiza tu pedido ahora</h2>
+            <p>¿Tienes hambre? Haz tu pedido directamente por WhatsApp y te lo llevamos lo antes posible.</p>
+            <a href="https://wa.me/573242070071" class="whatsapp-btn" target="_blank">
+                Pedir por WhatsApp
+            </a>
+        </section>
+        
+        <section class="menu-section">
+            <h2 class="section-title">Perros Calientes</h2>
+            <div class="product-grid">
+                <!-- Perro Clásico -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Perro Clásico</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan para perro</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salchicha</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa de tomate</span>
+                                <span>30 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Mostaza</span>
+                                <span>15 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Mayonesa</span>
+                                <span>20 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Papas en hilo</span>
+                                <span>20 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan para perro:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salchicha:</span>
+                                <span>$1,200</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa de tomate:</span>
+                                <span>$200</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Mostaza:</span>
+                                <span>$150</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Mayonesa:</span>
+                                <span>$250</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Papas en hilo:</span>
+                                <span>$400</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$3,000</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $6,500
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Perro Ranchero -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Perro Ranchero</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan para perro</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salchicha</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa ranchera</span>
+                                <span>40 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso mozzarella</span>
+                                <span>30 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Tocineta</span>
+                                <span>20 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Maíz tierno</span>
+                                <span>25 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan para perro:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salchicha:</span>
+                                <span>$1,200</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa ranchera:</span>
+                                <span>$400</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso mozzarella:</span>
+                                <span>$600</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Tocineta:</span>
+                                <span>$500</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Maíz tierno:</span>
+                                <span>$300</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$3,800</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $8,000
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Perro Hawaiano -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Perro Hawaiano</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan para perro</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salchicha</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Piña en trozos</span>
+                                <span>40 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa agridulce</span>
+                                <span>25 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso cheddar</span>
+                                <span>30 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Cebolla caramelizada</span>
+                                <span>20 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan para perro:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salchicha:</span>
+                                <span>$1,200</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Piña en trozos:</span>
+                                <span>$500</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa agridulce:</span>
+                                <span>$300</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso cheddar:</span>
+                                <span>$700</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Cebolla caramelizada:</span>
+                                <span>$350</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$3,850</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $8,200
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Perro Mexicano -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Perro Mexicano</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan para perro</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salchicha</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Guacamole</span>
+                                <span>50 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa picante</span>
+                                <span>20 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Jalapeños</span>
+                                <span>25 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Nachos triturados</span>
+                                <span>30 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan para perro:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salchicha:</span>
+                                <span>$1,200</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Guacamole:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa picante:</span>
+                                <span>$250</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Jalapeños:</span>
+                                <span>$300</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Nachos triturados:</span>
+                                <span>$400</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$3,750</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $8,000
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Perro BBQ -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Perro BBQ</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan para perro</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salchicha</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa BBQ</span>
+                                <span>40 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Cebolla frita</span>
+                                <span>25 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Tocineta</span>
+                                <span>30 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso cheddar</span>
+                                <span>25 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan para perro:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salchicha:</span>
+                                <span>$1,200</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa BBQ:</span>
+                                <span>$400</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Cebolla frita:</span>
+                                <span>$350</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Tocineta:</span>
+                                <span>$600</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso cheddar:</span>
+                                <span>$550</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$3,900</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $8,500
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="menu-section">
+            <h2 class="section-title">Hamburguesas</h2>
+            <div class="product-grid">
+                <!-- Hamburguesa Clásica -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Hamburguesa Clásica</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan de hamburguesa</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Carne de res</span>
+                                <span>150 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Lechuga</span>
+                                <span>30 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Tomate</span>
+                                <span>40 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Cebolla</span>
+                                <span>25 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsas</span>
+                                <span>30 ml</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan de hamburguesa:</span>
+                                <span>$1,000</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Carne de res:</span>
+                                <span>$2,500</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Lechuga:</span>
+                                <span>$300</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Tomate:</span>
+                                <span>$400</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Cebolla:</span>
+                                <span>$200</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsas:</span>
+                                <span>$350</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$4,750</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $10,000
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hamburguesa BBQ -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Hamburguesa BBQ</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan de hamburguesa</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Carne de res</span>
+                                <span>150 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa BBQ</span>
+                                <span>40 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso cheddar</span>
+                                <span>40 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Cebolla caramelizada</span>
+                                <span>30 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Tocineta</span>
+                                <span>35 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan de hamburguesa:</span>
+                                <span>$1,000</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Carne de res:</span>
+                                <span>$2,500</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa BBQ:</span>
+                                <span>$400</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso cheddar:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Cebolla caramelizada:</span>
+                                <span>$450</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Tocineta:</span>
+                                <span>$700</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$5,850</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $12,500
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hamburguesa Hawaiana -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Hamburguesa Hawaiana</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan de hamburguesa</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Carne de res</span>
+                                <span>150 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Piña a la plancha</span>
+                                <span>50 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso suizo</span>
+                                <span>40 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa teriyaki</span>
+                                <span>30 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Lechuga</span>
+                                <span>25 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan de hamburguesa:</span>
+                                <span>$1,000</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Carne de res:</span>
+                                <span>$2,500</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Piña a la plancha:</span>
+                                <span>$600</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso suizo:</span>
+                                <span>$900</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa teriyaki:</span>
+                                <span>$350</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Lechuga:</span>
+                                <span>$250</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$5,600</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $12,000
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hamburguesa Mexicana -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Hamburguesa Mexicana</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan de hamburguesa</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Carne de res</span>
+                                <span>150 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Guacamole</span>
+                                <span>60 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Jalapeños</span>
+                                <span>30 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa picante</span>
+                                <span>25 ml</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso pepper jack</span>
+                                <span>40 g</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan de hamburguesa:</span>
+                                <span>$1,000</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Carne de res:</span>
+                                <span>$2,500</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Guacamole:</span>
+                                <span>$900</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Jalapeños:</span>
+                                <span>$350</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa picante:</span>
+                                <span>$300</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso pepper jack:</span>
+                                <span>$850</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$5,900</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $12,800
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hamburguesa Doble Queso -->
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Hamburguesa Doble Queso</h3>
+                    </div>
+                    <div class="product-content">
+                        <h4>Ingredientes:</h4>
+                        <ul class="ingredient-list">
+                            <li class="ingredient-item">
+                                <span>Pan de hamburguesa</span>
+                                <span>1 unidad</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Carne de res</span>
+                                <span>200 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso cheddar</span>
+                                <span>50 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Queso americano</span>
+                                <span>40 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Tocineta</span>
+                                <span>40 g</span>
+                            </li>
+                            <li class="ingredient-item">
+                                <span>Salsa especial</span>
+                                <span>35 ml</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="cost-summary">
+                            <h4>Costos:</h4>
+                            <div class="cost-line">
+                                <span>Pan de hamburguesa:</span>
+                                <span>$1,000</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Carne de res:</span>
+                                <span>$3,300</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso cheddar:</span>
+                                <span>$1,000</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Queso americano:</span>
+                                <span>$700</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Tocineta:</span>
+                                <span>$800</span>
+                            </div>
+                            <div class="cost-line">
+                                <span>Salsa especial:</span>
+                                <span>$400</span>
+                            </div>
+                            <div class="cost-line total-cost">
+                                <span>Costo total:</span>
+                                <span>$7,200</span>
+                            </div>
+                        </div>
+                        
+                        <div class="suggested-price">
+                            Precio sugerido: $15,000
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <section class="social-section">
+        <div class="container">
+            <h2 class="social-title">Síguenos en nuestras redes sociales</h2>
+            <div class="social-links">
+                <a href="#" class="social-link facebook">Facebook</a>
+                <a href="#" class="social-link instagram">Instagram</a>
+                <a href="#" class="social-link tiktok">TikTok</a>
+                <a href="#" class="social-link youtube">YouTube</a>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>Inventario Comida Rápida &copy; 2023 - Todos los derechos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
